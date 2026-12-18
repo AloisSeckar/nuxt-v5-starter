@@ -10,7 +10,10 @@ I recommend this setup for learning and testing purposes or for simple projects 
 
 If you want to learn more about Nuxt, visit my [`demos-nuxt`](https://github.com/AloisSeckar/demos-nuxt) project with tutorials and examples.
 
+Check also my [`nuxt-v4-starter`](https://github.com/AloisSeckar/nuxt-v4-starter) project.
+
 ## How to use
+
 1. `git clone https://github.com/AloisSeckar/nuxt-v5-starter.git`
 2. `cd nuxt-v5-starter`
 3. `pnpm install`
@@ -20,4 +23,6 @@ If you want to learn more about Nuxt, visit my [`demos-nuxt`](https://github.com
 Congratulations. You have working Nuxt app project enhanced with ESLint and you can start building atop it.
 
 ## Tutorial article
+
 https://master-coda.cz/article/nuxt-simple
+
