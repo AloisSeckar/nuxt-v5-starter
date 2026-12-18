@@ -1,0 +1,28 @@
+{
+  "private": true,
+  "name": "nuxt-v5-starter",
+  "description": "A simple starter project for Nuxt 5",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "eslint": "eslint .",
+    "typecheck": "nuxt typecheck",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "nitro": "~3.0.261211-rc",
+    "nuxt": "~5.0.0-alpha.0",
+    "vue": "~3.5.47",
+    "vue-router": "~5.7.0"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "~1.17.0",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.4.0"
+  },
+  "packageManager": "pnpm@12.29.0"
+}

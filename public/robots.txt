@@ -1,0 +1,3 @@
+# (2026-12-18) https://play.nuxt.com/?nuxt=5#open=public/robots.txt
+User-Agent: *
+Disallow:
